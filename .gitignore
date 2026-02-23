@@ -1,0 +1,12 @@
+# Local toolchains
+.tools/
+
+# Rust
+server/target/
+server/data/
+server/.env
+
+# Flutter
+app/.dart_tool/
+app/build/
+app/.idea/
